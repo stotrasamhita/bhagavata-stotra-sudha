@@ -95,7 +95,7 @@ shows any whose text differs. **Correct a shared stotra in both.** When another 
 | 8.7.21–35 | प्रजापतिकृत-शिवस्तुतिः | `skandha-08/PrajapatikrtaShivaStuti.tex` |  |
 | 8.12.4–13 | शिवकृत-भगवत्स्तुतिः | `skandha-08/ShivakrtaBhagavatStuti.tex` |  |
 | 8.16.29–37 | पयोव्रतस्तोत्रम् | `skandha-08/PayovrataStotram.tex` |  |
-| 8.17.8–10 | अदितिकृत-भगवत्स्तुतिः | `skandha-08/AditiStuti.tex` | 1 |
+| 8.17.8–10 | अदितिकृत-भगवत्स्तुतिः | `skandha-08/AditiStuti.tex` |  |
 | 8.17.25–28 | ब्रह्मकृत-वामनस्तुतिः | `skandha-08/BrahmakrtaVamanaStuti.tex` |  |
 | 8.18.29–31 | बलिकृतं वामनस्वागतम् | `skandha-08/BalikrtaVamanaSvagatam.tex` |  |
 | 8.22.2–11 | बलिकृत-वामनस्तुतिः | `skandha-08/BaliStuti.tex` |  |
@@ -159,16 +159,16 @@ shows any whose text differs. **Correct a shared stotra in both.** When another 
 | 10.86.44–49 | श्रुतदेवकृत-श्रीकृष्णस्तुतिः | `skandha-10/ShrutadevaStuti.tex` |  |
 | 10.87.14–41 | वेदस्तुतिः | `skandha-10/VedaStuti.tex` |  |
 | 10.90.15–24 | महिषीगीतम् | `skandha-10/MahishiGitam.tex` | 1 |
-| 10.90.48 | जयति जननिवासः | `skandha-10/JayatiJananivasah.tex` | 1 |
+| 10.90.48 | जयति जननिवासः | `skandha-10/JayatiJananivasah.tex` |  |
 | 11.5.29–30 | द्वापरयुगे भगवन्नमस्कारः | `skandha-11/DvaparaNamaskara.tex` |  |
 | 11.5.33–34 | करभाजनोक्ता महापुरुषवन्दना | `skandha-11/DhyeyamSada.tex` |  |
 | 11.6.7–19 | देवकृत-श्रीकृष्णस्तुतिः | `skandha-11/DevakrtaKrishnaStuti.tex` |  |
 | 11.6.42–49 | उद्धवकृत-श्रीकृष्णस्तुतिः | `skandha-11/UddhavakrtaKrishnaStuti.tex` |  |
-| 11.7.14–18 | उद्धवकृत-शरणागतिः | `skandha-11/UddhavaSharanagati.tex` | 1 |
+| 11.7.14–18 | उद्धवकृत-शरणागतिः | `skandha-11/UddhavaSharanagati.tex` |  |
 | 11.29.37–40 | उद्धवकृत-श्रीकृष्णस्तुतिः (बदरीप्रस्थाने) | `skandha-11/UddhavakrtaKrishnaStuti-Badari.tex` |  |
 | 12.6.2–7 | परीक्षित्कृत-शुकस्तुतिः | `skandha-12/ParikshitkrtaShukaStuti.tex` |  |
 | 12.6.67–72 | याज्ञवल्क्यकृत-सूर्यस्तुतिः | `skandha-12/YajnavalkyakrtaSuryaStuti.tex` |  |
-| 12.8.40–49 | मार्कण्डेयकृत-नरनारायणस्तुतिः | `skandha-12/MarkandeyaStuti.tex` | 1 |
+| 12.8.40–49 | मार्कण्डेयकृत-नरनारायणस्तुतिः | `skandha-12/MarkandeyaStuti.tex` |  |
 | 12.9.4–6 | मार्कण्डेयकृत-नरनारायणप्रार्थना | `skandha-12/MarkandeyaPrarthana.tex` |  |
 | 12.10.28–34 | मार्कण्डेयकृत-शिवस्तुतिः | `skandha-12/MarkandeyakrtaShivaStuti.tex` |  |
 | 12.12.66–68, 12.13.1, 12.13.19–23 | श्रीमद्भागवतोपसंहार-मङ्गलम् | `skandha-12/BhagavataUpasamharaMangalam.tex` |  |
