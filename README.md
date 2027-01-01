@@ -2,7 +2,7 @@
 
 All the stutis of the Śrīmad Bhāgavatam, one folder for each skandha. The list starts from the 75 stutis of the Gita Press भागवतस्तुतिसंग्रह; 23 more were added from the Bhāgavatam itself. Another 56 came from a second pass over the whole text (December 2026): the short prayers, the opening and closing maṅgalas, the dhyānas and the gītās. `bhagavata-stotra-sudha.tex` is the book, in the order of the text.
 
-The text is that of the Gita Press Bhāgavatam (lipi-drishti, branch `gitapress-text`), in house spelling. It was compared by script with the GRETIL text: slips of the extraction were corrected against the printed page, and true variants were left as Gita Press has them. The `%` after a verse is its place in the Bhāgavatam.
+The verses come from [Bhagavatam-GitaPress](https://github.com/stotrasamhita/Bhagavatam-GitaPress), in house spelling. **Correct a verse there, not here:** once a day `sync_verses.py` of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles) copies the verses that have changed and pushes them to this repository. `source-exceptions.tsv` lists the verses that differ on purpose, and those held back because the full text has to be looked at. It was compared by script with the GRETIL text: slips of the extraction were corrected against the printed page, and true variants were left as Gita Press has them. The `%` after a verse is its place in the Bhāgavatam.
 
 **Not proofread yet.** Doubtful readings are marked `% ?` in the files, and counted in the last column below.
 
@@ -22,7 +22,7 @@ This repository has the complete collection. [स्तोत्रमहोद�
 python3 check_shared.py
 ```
 
-shows any whose text differs. **Correct a shared stotra in both.** When another one is taken into स्तोत्रमहोदधिः, add its line to `shared.tsv`.
+shows any whose text differs. Their verses are synced from the full text in both; **correct anything else in both.** When another one is taken into स्तोत्रमहोदधिः, add its line to `shared.tsv`.
 
 ## The stotras
 
