@@ -4,7 +4,7 @@ All the stutis of the Śrīmad Bhāgavatam, one folder for each skandha. The lis
 
 The verses come from [Bhagavatam-GitaPress](https://github.com/stotrasamhita/Bhagavatam-GitaPress), in house spelling. **Correct a verse there, not here:** once a day `sync_verses.py` of [stotra-utils](https://github.com/stotrasamhita/stotra-utils) copies the verses that have changed and pushes them to this repository. `source-exceptions.tsv` lists the verses that differ on purpose, and those held back because the full text has to be looked at. It was compared by script with the GRETIL text: slips of the extraction were corrected against the printed page, and true variants were left as Gita Press has them. The `%` after a verse is its place in the Bhāgavatam.
 
-**Not proofread yet.** Doubtful readings are marked `% ?` in the files, and counted in the last column below.
+**Not proofread yet.** Doubtful readings are marked `% ?` in the files, and counted in the last column below; none is open now (2027-01-02).
 
 ## Building
 
@@ -114,10 +114,10 @@ shows any whose text differs. Their verses are synced from the full text in both
 | 10.6.22–29 | बालरक्षा | `skandha-10/Balaraksha.tex` |  |
 | 10.10.29–38 | नलकूबरमणिग्रीवकृत-श्रीकृष्णस्तुतिः | `skandha-10/NalakubaraManigrivaStuti.tex` |  |
 | 10.14.1–40 | ब्रह्मकृत-श्रीकृष्णस्तुतिः | `skandha-10/BrahmakrtaKrishnaStuti.tex` |  |
-| 10.16.33–53 | नागपत्नीकृत-श्रीकृष्णस्तुतिः | `skandha-10/NagapatniStuti.tex` | 1 |
+| 10.16.33–53 | नागपत्नीकृत-श्रीकृष्णस्तुतिः | `skandha-10/NagapatniStuti.tex` |  |
 | 10.16.56–59 | कालियकृत-श्रीकृष्णस्तुतिः | `skandha-10/KaliyaStuti.tex` |  |
 | 10.21.5 | वेणुगोपालध्यानम् | `skandha-10/BarhapidamDhyanam.tex` |  |
-| 10.21.7–19 | वेणुगीतम् | `skandha-10/VenuGitam.tex` | 1 |
+| 10.21.7–19 | वेणुगीतम् | `skandha-10/VenuGitam.tex` |  |
 | 10.22.4 | गोपीकृत-कात्यायनीमन्त्रः | `skandha-10/KatyayaniMantra.tex` |  |
 | 10.23.38–51 | यज्वब्राह्मणानुतापः | `skandha-10/YajvaBrahmanaStuti.tex` |  |
 | 10.27.4–13 | इन्द्रकृत-श्रीकृष्णस्तुतिः | `skandha-10/IndraStuti.tex` |  |
@@ -158,7 +158,7 @@ shows any whose text differs. Their verses are synced from the full text in both
 | 10.86.31–36 | बहुलाश्वकृत-श्रीकृष्णस्तुतिः | `skandha-10/BahulashvakrtaKrishnaStuti.tex` |  |
 | 10.86.44–49 | श्रुतदेवकृत-श्रीकृष्णस्तुतिः | `skandha-10/ShrutadevaStuti.tex` |  |
 | 10.87.14–41 | वेदस्तुतिः | `skandha-10/VedaStuti.tex` |  |
-| 10.90.15–24 | महिषीगीतम् | `skandha-10/MahishiGitam.tex` | 1 |
+| 10.90.15–24 | महिषीगीतम् | `skandha-10/MahishiGitam.tex` |  |
 | 10.90.48 | जयति जननिवासः | `skandha-10/JayatiJananivasah.tex` |  |
 | 11.5.29–30 | द्वापरयुगे भगवन्नमस्कारः | `skandha-11/DvaparaNamaskara.tex` |  |
 | 11.5.33–34 | करभाजनोक्ता महापुरुषवन्दना | `skandha-11/DhyeyamSada.tex` |  |
